@@ -1,30 +1,29 @@
 {
-  "sentence": "Blocked in means nothing if your mysterfunpeanehhmis never leaves the parking lot.",
-  "date": "2026-11-27",
-  "theme": "cinema",
+  "sentence": "Hole pick lands jorkwood. Everything else is just noise you packed.\n\n---\n\nTrying again \u2014 that one uses a banned pattern (\"just\").\n\n---\n\nDrafting silently, scoring, then outputting only the winner:\n\nYou cannot reach hole pick without first going jorkwood about it.",
+  "date": "2026-11-28",
+  "theme": "johnpork",
   "wombos": [
     {
-      "word": "Mysterfunpeanehhmis",
+      "word": "Jorkwood",
       "components": [
-        "Mysterpeanemis",
-        "Funky",
-        "Ehh"
+        "John Pork",
+        "Kirk W Good"
       ],
-      "definition": "A mysterious peak cinema analysis delivered with a funky, ehh-inflected indifference \u2014 a cryptic critical breakdown that is simultaneously groovy and noncommittal.",
-      "part_of_speech": "Noun",
-      "theme": "cinema",
-      "example": "Nobody could tell if he loved or hated it \u2014 the whole thread was a mysterfunpeanehhmis."
+      "definition": "A quirky, niche acknowledgment that John Pork is, in fact, good.",
+      "part_of_speech": "Adjective",
+      "theme": "johnpork",
+      "example": "I've come around \u2014 John Pork is genuinely jorkwood."
     },
     {
-      "word": "Blocked In",
+      "word": "Hole Pick",
       "components": [
-        "Ball",
-        "Locked In"
+        "Holy",
+        "Epic"
       ],
-      "definition": "Fully dialed in and focused on mastering a subject, powered by sheer balledge (deep knowledge).",
+      "definition": "Something that is both holy and epic \u2014 twincredible and twinspiring in nature, worthy of reverence and awe at the highest level.",
       "part_of_speech": "Adjective",
-      "theme": "knowledge",
-      "example": "After a week of cramming, I'm fully blocked in for the exam."
+      "theme": "excellence",
+      "example": "Finding that level 67 lapiece in the peanut pot was absolutely hole pick."
     }
   ]
 }
