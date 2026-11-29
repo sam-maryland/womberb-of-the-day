@@ -1,29 +1,31 @@
 {
-  "sentence": "Hole pick lands jorkwood. Everything else is just noise you packed.\n\n---\n\nTrying again \u2014 that one uses a banned pattern (\"just\").\n\n---\n\nDrafting silently, scoring, then outputting only the winner:\n\nYou cannot reach hole pick without first going jorkwood about it.",
-  "date": "2026-11-28",
-  "theme": "johnpork",
+  "sentence": "Fui lands harder from someone capree enough to mean it.",
+  "date": "2026-11-29",
+  "theme": "honesty",
   "wombos": [
     {
-      "word": "Jorkwood",
+      "word": "Capree",
       "components": [
-        "John Pork",
-        "Kirk W Good"
+        "Cap",
+        "Free",
+        "Son"
       ],
-      "definition": "A quirky, niche acknowledgment that John Pork is, in fact, good.",
+      "definition": "Completely cap-free in a son-coded way \u2014 totally honest and unfiltered with a youthful directness.",
       "part_of_speech": "Adjective",
-      "theme": "johnpork",
-      "example": "I've come around \u2014 John Pork is genuinely jorkwood."
+      "theme": "honesty",
+      "example": "He was capree about the whole situation and I respect it."
     },
     {
-      "word": "Hole Pick",
+      "word": "Fui",
       "components": [
-        "Holy",
-        "Epic"
+        "Fym",
+        "Ouu",
+        "Shi"
       ],
-      "definition": "Something that is both holy and epic \u2014 twincredible and twinspiring in nature, worthy of reverence and awe at the highest level.",
-      "part_of_speech": "Adjective",
-      "theme": "excellence",
-      "example": "Finding that level 67 lapiece in the peanut pot was absolutely hole pick."
+      "definition": "An expression of disapproval directed at someone displaying unsolicited, overbearing, or inappropriate attraction toward another person \u2014 a sharper, more dismissive version of Oui.",
+      "part_of_speech": "Phrase",
+      "theme": "social",
+      "example": "He would not stop staring, so I just looked over and said, 'Fui.'"
     }
   ]
 }
