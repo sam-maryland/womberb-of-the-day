@@ -1,31 +1,33 @@
 {
-  "sentence": "Fui lands harder from someone capree enough to mean it.",
-  "date": "2026-11-29",
-  "theme": "honesty",
+  "sentence": "Brodents will never witness Mysterenmissusjorkpeanemis from the back row.",
+  "date": "2026-11-30",
+  "theme": "cinema",
   "wombos": [
     {
-      "word": "Capree",
+      "word": "Mysterenmissusjorkpeanemis",
       "components": [
-        "Cap",
-        "Free",
-        "Son"
+        "Mysterious",
+        "Enigmatic",
+        "Misunderstood",
+        "Sus",
+        "John Pork",
+        "Peanemis"
       ],
-      "definition": "Completely cap-free in a son-coded way \u2014 totally honest and unfiltered with a youthful directness.",
-      "part_of_speech": "Adjective",
-      "theme": "honesty",
-      "example": "He was capree about the whole situation and I respect it."
+      "definition": "The ultimate convergence of John Pork's defining traits \u2014 mysterious, enigmatic, misunderstood, and sus \u2014 channeled into a single peak cinema analysis flow state. The most concentrated form of Jorkpeanemis.",
+      "part_of_speech": "Noun",
+      "theme": "cinema",
+      "example": "No one has ever entered full Mysterenmissusjorkpeanemis and come back the same."
     },
     {
-      "word": "Fui",
+      "word": "Brodents",
       "components": [
-        "Fym",
-        "Ouu",
-        "Shi"
+        "Bro",
+        "Students"
       ],
-      "definition": "An expression of disapproval directed at someone displaying unsolicited, overbearing, or inappropriate attraction toward another person \u2014 a sharper, more dismissive version of Oui.",
-      "part_of_speech": "Phrase",
-      "theme": "social",
-      "example": "He would not stop staring, so I just looked over and said, 'Fui.'"
+      "definition": "Students who are acting up, misbehaving, or being generally foolish \u2014 the bro-coded subset of a classroom or group.",
+      "part_of_speech": "Noun",
+      "theme": "education",
+      "example": "These brodents won't stop talking over the lecture."
     }
   ]
 }
