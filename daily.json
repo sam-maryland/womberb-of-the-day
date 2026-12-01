@@ -1,33 +1,30 @@
 {
-  "sentence": "Brodents will never witness Mysterenmissusjorkpeanemis from the back row.",
-  "date": "2026-11-30",
-  "theme": "cinema",
+  "sentence": "Spuent voices go quich\u00e9 fastest. Speak plainly or not at all.",
+  "date": "2026-12-01",
+  "theme": "communication",
   "wombos": [
     {
-      "word": "Mysterenmissusjorkpeanemis",
+      "word": "Spuent",
       "components": [
-        "Mysterious",
-        "Enigmatic",
-        "Misunderstood",
-        "Sus",
-        "John Pork",
-        "Peanemis"
+        "Specially",
+        "Fluent"
       ],
-      "definition": "The ultimate convergence of John Pork's defining traits \u2014 mysterious, enigmatic, misunderstood, and sus \u2014 channeled into a single peak cinema analysis flow state. The most concentrated form of Jorkpeanemis.",
-      "part_of_speech": "Noun",
-      "theme": "cinema",
-      "example": "No one has ever entered full Mysterenmissusjorkpeanemis and come back the same."
+      "definition": "Specially fluent \u2014 possessing a distinct, refined smoothness in speech or social delivery that sets you apart and commands attention.",
+      "part_of_speech": "Adjective",
+      "theme": "communication",
+      "example": "You can't just say oui twice \u2014 you have to be spuent if you want her to notice you."
     },
     {
-      "word": "Brodents",
+      "word": "Quich\u00e9",
       "components": [
-        "Bro",
-        "Students"
+        "Quirky",
+        "Niche",
+        "Clich\u00e9"
       ],
-      "definition": "Students who are acting up, misbehaving, or being generally foolish \u2014 the bro-coded subset of a classroom or group.",
-      "part_of_speech": "Noun",
-      "theme": "education",
-      "example": "These brodents won't stop talking over the lecture."
+      "definition": "So quirky and niche that it's become overdone \u2014 quiche behavior that has crossed into clich\u00e9 territory. When your niche becomes the new normal, you've gone quich\u00e9.",
+      "part_of_speech": "Adjective",
+      "theme": "quiche",
+      "example": ""
     }
   ]
 }
