@@ -1,30 +1,29 @@
 {
-  "sentence": "Spuent voices go quich\u00e9 fastest. Speak plainly or not at all.",
-  "date": "2026-12-01",
+  "sentence": "Verain it at the peapod, or not at all.",
+  "date": "2026-12-03",
   "theme": "communication",
   "wombos": [
     {
-      "word": "Spuent",
+      "word": "Verain",
       "components": [
-        "Specially",
-        "Fluent"
+        "Verity",
+        "Explain"
       ],
-      "definition": "Specially fluent \u2014 possessing a distinct, refined smoothness in speech or social delivery that sets you apart and commands attention.",
-      "part_of_speech": "Adjective",
+      "definition": "To explain something with complete verity and sincerity \u2014 to break something down in a way that is thoroughly honest and genuine.",
+      "part_of_speech": "Verb",
       "theme": "communication",
-      "example": "You can't just say oui twice \u2014 you have to be spuent if you want her to notice you."
+      "example": "Can you verain exactly what happened at the meeting?"
     },
     {
-      "word": "Quich\u00e9",
+      "word": "Peapod",
       "components": [
-        "Quirky",
-        "Niche",
-        "Clich\u00e9"
+        "Peak",
+        "Pod"
       ],
-      "definition": "So quirky and niche that it's become overdone \u2014 quiche behavior that has crossed into clich\u00e9 territory. When your niche becomes the new normal, you've gone quich\u00e9.",
-      "part_of_speech": "Adjective",
-      "theme": "quiche",
-      "example": ""
+      "definition": "A peak natural spot \u2014 a scenic, tranquil outdoor environment that feels like a perfect twin of nature at its finest.",
+      "part_of_speech": "Noun",
+      "theme": "nature",
+      "example": "Let's head down to the Peapod and see if we can spot a lapis."
     }
   ]
 }
