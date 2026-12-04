@@ -1,29 +1,30 @@
 {
-  "sentence": "Verain it at the peapod, or not at all.",
-  "date": "2026-12-03",
-  "theme": "communication",
+  "sentence": "Jork dust nug loud enough and your quiche peanemis will find its audience.",
+  "date": "2026-12-04",
+  "theme": "affirmation",
   "wombos": [
     {
-      "word": "Verain",
+      "word": "Jork Dust Nug",
       "components": [
-        "Verity",
-        "Explain"
+        "John Pork",
+        "Du Bist Gut Genug"
       ],
-      "definition": "To explain something with complete verity and sincerity \u2014 to break something down in a way that is thoroughly honest and genuine.",
-      "part_of_speech": "Verb",
-      "theme": "communication",
-      "example": "Can you verain exactly what happened at the meeting?"
+      "definition": "A John Pork rendering of the affirmation 'Du bist gut genug' (You are good enough) \u2014 pork-coded self-affirmation for when you need to believe in yourself.",
+      "part_of_speech": "Phrase",
+      "theme": "affirmation",
+      "example": "Feeling down? Remember: jork dust nug."
     },
     {
-      "word": "Peapod",
+      "word": "Quiche Peanemis",
       "components": [
-        "Peak",
-        "Pod"
+        "Quirky",
+        "Niche",
+        "Peanemis"
       ],
-      "definition": "A peak natural spot \u2014 a scenic, tranquil outdoor environment that feels like a perfect twin of nature at its finest.",
+      "definition": "A peak cinema analysis that focuses on content which is quirky and niche \u2014 an offbeat, hyper-specific deep dive into obscure or unconventional subject matter.",
       "part_of_speech": "Noun",
-      "theme": "nature",
-      "example": "Let's head down to the Peapod and see if we can spot a lapis."
+      "theme": "analysis",
+      "example": "That documentary breakdown was a full quiche peanemis \u2014 nobody else would have even noticed those details."
     }
   ]
 }
