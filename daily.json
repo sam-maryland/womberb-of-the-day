@@ -1,30 +1,29 @@
 {
-  "sentence": "Jork dust nug loud enough and your quiche peanemis will find its audience.",
-  "date": "2026-12-04",
-  "theme": "affirmation",
+  "sentence": "No goatpeanemis survives a room you entered LeBronfident about leaving.",
+  "date": "2026-12-05",
+  "theme": "cinema",
   "wombos": [
     {
-      "word": "Jork Dust Nug",
+      "word": "Goatpeanemis",
       "components": [
-        "John Pork",
-        "Du Bist Gut Genug"
-      ],
-      "definition": "A John Pork rendering of the affirmation 'Du bist gut genug' (You are good enough) \u2014 pork-coded self-affirmation for when you need to believe in yourself.",
-      "part_of_speech": "Phrase",
-      "theme": "affirmation",
-      "example": "Feeling down? Remember: jork dust nug."
-    },
-    {
-      "word": "Quiche Peanemis",
-      "components": [
-        "Quirky",
-        "Niche",
+        "GOAT",
         "Peanemis"
       ],
-      "definition": "A peak cinema analysis that focuses on content which is quirky and niche \u2014 an offbeat, hyper-specific deep dive into obscure or unconventional subject matter.",
+      "definition": "The greatest-of-all-time peak cinema analysis \u2014 a peanemis so thorough and exceptional that it reaches GOAT-level status.",
       "part_of_speech": "Noun",
-      "theme": "analysis",
-      "example": "That documentary breakdown was a full quiche peanemis \u2014 nobody else would have even noticed those details."
+      "theme": "cinema",
+      "example": "That three-hour breakdown of the film's symbolism was a pure goatpeanemis."
+    },
+    {
+      "word": "LeBronfident",
+      "components": [
+        "LeBron",
+        "Confident"
+      ],
+      "definition": "Possessing or lacking the supreme, LeBron James-tier confidence required to walk into a high-stakes situation.",
+      "part_of_speech": "Adjective",
+      "theme": "confidence",
+      "example": "You have to be LeBronfident going into that room or they will eat you alive."
     }
   ]
 }
