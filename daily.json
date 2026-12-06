@@ -1,29 +1,29 @@
 {
-  "sentence": "No goatpeanemis survives a room you entered LeBronfident about leaving.",
-  "date": "2026-12-05",
-  "theme": "cinema",
+  "sentence": "Your sonbling deserves more than a guesstimate of your loyalty.",
+  "date": "2026-12-06",
+  "theme": "relationships",
   "wombos": [
     {
-      "word": "Goatpeanemis",
+      "word": "Sonbling",
       "components": [
-        "GOAT",
-        "Peanemis"
+        "Son",
+        "Sibling"
       ],
-      "definition": "The greatest-of-all-time peak cinema analysis \u2014 a peanemis so thorough and exceptional that it reaches GOAT-level status.",
+      "definition": "A sibling who carries the 'son' energy \u2014 a brother or sister you regard with that same familiar, grounded affection.",
       "part_of_speech": "Noun",
-      "theme": "cinema",
-      "example": "That three-hour breakdown of the film's symbolism was a pure goatpeanemis."
+      "theme": "relationships",
+      "example": "Me and my sonbling have been tight since day one."
     },
     {
-      "word": "LeBronfident",
+      "word": "Guesstimate",
       "components": [
-        "LeBron",
-        "Confident"
+        "Guess",
+        "Estimate"
       ],
-      "definition": "Possessing or lacking the supreme, LeBron James-tier confidence required to walk into a high-stakes situation.",
-      "part_of_speech": "Adjective",
-      "theme": "confidence",
-      "example": "You have to be LeBronfident going into that room or they will eat you alive."
+      "definition": "A rough calculation or approximation made with limited information \u2014 more informed than a pure guess but less rigorous than a true estimate.",
+      "part_of_speech": "Noun",
+      "theme": "cognition",
+      "example": "I'd say about two hundred people showed up, but that's just a guesstimate."
     }
   ]
 }
