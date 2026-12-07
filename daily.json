@@ -1,29 +1,29 @@
 {
-  "sentence": "Your sonbling deserves more than a guesstimate of your loyalty.",
-  "date": "2026-12-06",
-  "theme": "relationships",
+  "sentence": "Maybesolutely is not how a meafball shows up.",
+  "date": "2026-12-07",
+  "theme": "commitment",
   "wombos": [
     {
-      "word": "Sonbling",
+      "word": "Maybesolutely",
       "components": [
-        "Son",
-        "Sibling"
+        "Maybe",
+        "Absolutely"
       ],
-      "definition": "A sibling who carries the 'son' energy \u2014 a brother or sister you regard with that same familiar, grounded affection.",
-      "part_of_speech": "Noun",
-      "theme": "relationships",
-      "example": "Me and my sonbling have been tight since day one."
+      "definition": "A commitment level stronger than a maybe but short of a full yes \u2014 a tentative lean toward doing something without fully committing to it.",
+      "part_of_speech": "Adverb",
+      "theme": "commitment",
+      "example": "Am I going to the party tonight? Maybesolutely."
     },
     {
-      "word": "Guesstimate",
+      "word": "Meafball",
       "components": [
-        "Guess",
-        "Estimate"
+        "Me AF",
+        "Ball AF"
       ],
-      "definition": "A rough calculation or approximation made with limited information \u2014 more informed than a pure guess but less rigorous than a true estimate.",
-      "part_of_speech": "Noun",
-      "theme": "cognition",
-      "example": "I'd say about two hundred people showed up, but that's just a guesstimate."
+      "definition": "Someone who is both deeply relatable to you and extremely skilled \u2014 a person you identify with strongly precisely because they embody the same kind of excellence you aspire to.",
+      "part_of_speech": "Adjective",
+      "theme": "identity",
+      "example": "LeBron is meafball \u2014 I see myself in every move he makes on the court."
     }
   ]
 }
