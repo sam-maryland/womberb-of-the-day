@@ -1,29 +1,29 @@
 {
-  "sentence": "Maybesolutely is not how a meafball shows up.",
-  "date": "2026-12-07",
-  "theme": "commitment",
+  "sentence": "Bronely men seek chaptpeanemis. Neither one answers the door.",
+  "date": "2026-12-08",
+  "theme": "media",
   "wombos": [
     {
-      "word": "Maybesolutely",
+      "word": "Chaptpeanemis",
       "components": [
-        "Maybe",
-        "Absolutely"
+        "ChatGPT",
+        "Peanemis"
       ],
-      "definition": "A commitment level stronger than a maybe but short of a full yes \u2014 a tentative lean toward doing something without fully committing to it.",
-      "part_of_speech": "Adverb",
-      "theme": "commitment",
-      "example": "Am I going to the party tonight? Maybesolutely."
+      "definition": "A peak cinema analysis generated or assisted by ChatGPT \u2014 an AI-powered deep dive into film or media.",
+      "part_of_speech": "Noun",
+      "theme": "media",
+      "example": "I asked the AI to break down the ending and got a full chaptpeanemis back."
     },
     {
-      "word": "Meafball",
+      "word": "Bronely",
       "components": [
-        "Me AF",
-        "Ball AF"
+        "Bro",
+        "Lonely"
       ],
-      "definition": "Someone who is both deeply relatable to you and extremely skilled \u2014 a person you identify with strongly precisely because they embody the same kind of excellence you aspire to.",
+      "definition": "The specific loneliness felt by a bro \u2014 a state of solitude that is distinctly masculine and low-key unspoken, the kind a guy won't easily admit to.",
       "part_of_speech": "Adjective",
-      "theme": "identity",
-      "example": "LeBron is meafball \u2014 I see myself in every move he makes on the court."
+      "theme": "emotions",
+      "example": "He laughed it off at the party, but deep down he was totally Bronely."
     }
   ]
 }
