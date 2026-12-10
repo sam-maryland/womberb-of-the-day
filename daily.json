@@ -1,29 +1,29 @@
 {
-  "sentence": "Veritite women carry the most rectumultuous shadows.",
-  "date": "2026-12-09",
-  "theme": "appearance",
+  "sentence": "Never staycation with someone chilligerent about where to sit.",
+  "date": "2026-12-10",
+  "theme": "humor",
   "wombos": [
     {
-      "word": "Veritite",
+      "word": "Chilligerent",
       "components": [
-        "Very",
-        "Petite"
+        "Chill",
+        "Belligerent"
       ],
-      "definition": "Extremely small or tiny in stature \u2014 a bilingual wombo blending English and French to describe someone who is notably, unmistakably petite.",
+      "definition": "Chill on the surface but somehow still belligerent \u2014 the paradox of being relaxed and combative at the same time. Someone who seems unbothered but is absolutely picking a fight about it.",
       "part_of_speech": "Adjective",
-      "theme": "appearance",
-      "example": "She walked into the room and everyone noticed \u2014 absolutely veritite."
+      "theme": "humor",
+      "example": ""
     },
     {
-      "word": "Rectumultuous",
+      "word": "Staycation",
       "components": [
-        "Recall",
-        "Tumultuous"
+        "Stay",
+        "Vacation"
       ],
-      "definition": "The chaotic, cringe-laden feeling triggered by a sudden, unwanted memory of something embarrassing from your past \u2014 the kind of recall that makes you want to spiral or crash out.",
-      "part_of_speech": "Adjective",
-      "theme": "emotion",
-      "example": ""
+      "definition": "A vacation spent at or near one's home rather than traveling to a distant destination \u2014 all the rest of a holiday without the travel.",
+      "part_of_speech": "Noun",
+      "theme": "lifestyle",
+      "example": "We couldn't afford flights this year, so we had a staycation instead."
     }
   ]
 }
