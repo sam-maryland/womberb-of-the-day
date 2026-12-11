@@ -1,29 +1,30 @@
 {
-  "sentence": "Never staycation with someone chilligerent about where to sit.",
-  "date": "2026-12-10",
-  "theme": "humor",
+  "sentence": "Flocked in looks quichous until the deadline finds the room empty.",
+  "date": "2026-12-11",
+  "theme": "hustle",
   "wombos": [
     {
-      "word": "Chilligerent",
+      "word": "Flocked In",
       "components": [
-        "Chill",
-        "Belligerent"
+        "Fake",
+        "Locked In"
       ],
-      "definition": "Chill on the surface but somehow still belligerent \u2014 the paradox of being relaxed and combative at the same time. Someone who seems unbothered but is absolutely picking a fight about it.",
-      "part_of_speech": "Adjective",
-      "theme": "humor",
-      "example": ""
+      "definition": "The state of appearing locked in or deeply focused without actually being so \u2014 a performative version of the grind that lacks genuine commitment.",
+      "part_of_speech": "Phrase",
+      "theme": "hustle",
+      "example": "He's not really working \u2014 he's just flocked in for the camera."
     },
     {
-      "word": "Staycation",
+      "word": "Quichous",
       "components": [
-        "Stay",
-        "Vacation"
+        "Quirky",
+        "Niche",
+        "Curious"
       ],
-      "definition": "A vacation spent at or near one's home rather than traveling to a distant destination \u2014 all the rest of a holiday without the travel.",
-      "part_of_speech": "Noun",
-      "theme": "lifestyle",
-      "example": "We couldn't afford flights this year, so we had a staycation instead."
+      "definition": "Quirky and niche, but also intriguingly curious \u2014 something that makes you want to know more. A step beyond quiche: not just odd, but fascinatingly odd.",
+      "part_of_speech": "Adjective",
+      "theme": "quiche",
+      "example": ""
     }
   ]
 }
