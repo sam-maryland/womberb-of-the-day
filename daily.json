@@ -1,29 +1,29 @@
 {
-  "sentence": "Flocked in looks quichous until the deadline finds the room empty.",
-  "date": "2026-12-11",
-  "theme": "hustle",
+  "sentence": "Womboclat what you hide. Your meafloaf face always finds the mirror.",
+  "date": "2026-12-12",
+  "theme": "identity",
   "wombos": [
     {
-      "word": "Flocked In",
+      "word": "Meafloaf",
       "components": [
-        "Fake",
-        "Locked In"
+        "Me AF",
+        "Lowkey AF"
       ],
-      "definition": "The state of appearing locked in or deeply focused without actually being so \u2014 a performative version of the grind that lacks genuine commitment.",
-      "part_of_speech": "Phrase",
-      "theme": "hustle",
-      "example": "He's not really working \u2014 he's just flocked in for the camera."
+      "definition": "Deeply, lowkey relatable \u2014 used when something is 'me AF' in a quiet, understated way. The unspoken version of 'that's literally me.'",
+      "part_of_speech": "Adjective",
+      "theme": "identity",
+      "example": "That Meat Mountain at Barby's is very meafloaf."
     },
     {
-      "word": "Quichous",
+      "word": "Womboclat",
       "components": [
-        "Quirky",
-        "Niche",
-        "Curious"
+        "Word",
+        "Combo",
+        "Bomboclat"
       ],
-      "definition": "Quirky and niche, but also intriguingly curious \u2014 something that makes you want to know more. A step beyond quiche: not just odd, but fascinatingly odd.",
-      "part_of_speech": "Adjective",
-      "theme": "quiche",
+      "definition": "A wombo-universe expletive used to express strong disapproval or disgust. Derived from Jamaican patois 'bomboclat,' a strong profanity. The go-to wombo curse word when something is truly unacceptable.",
+      "part_of_speech": "Noun",
+      "theme": "humor",
       "example": ""
     }
   ]
