@@ -1,30 +1,31 @@
 {
-  "sentence": "Womboclat what you hide. Your meafloaf face always finds the mirror.",
-  "date": "2026-12-12",
-  "theme": "identity",
+  "sentence": "Never drop a totstrap outside Barby's and expect honest attention.",
+  "date": "2026-12-13",
+  "theme": "food",
   "wombos": [
     {
-      "word": "Meafloaf",
+      "word": "Barby's",
       "components": [
-        "Me AF",
-        "Lowkey AF"
+        "Big Arch",
+        "Genuinely",
+        "Arby's"
       ],
-      "definition": "Deeply, lowkey relatable \u2014 used when something is 'me AF' in a quiet, understated way. The unspoken version of 'that's literally me.'",
-      "part_of_speech": "Adjective",
-      "theme": "identity",
-      "example": "That Meat Mountain at Barby's is very meafloaf."
+      "definition": "Arby's in its big-arch, genuine form \u2014 Sendy's recurring reverent label for the platonic ideal of a roast beef sandwich.",
+      "part_of_speech": "Noun",
+      "theme": "food",
+      "example": "Let's go nerpesmaxxing this tweekend and end the night at Barby's."
     },
     {
-      "word": "Womboclat",
+      "word": "Totstrap",
       "components": [
-        "Word",
-        "Combo",
-        "Bomboclat"
+        "Total",
+        "Thirst",
+        "Trap"
       ],
-      "definition": "A wombo-universe expletive used to express strong disapproval or disgust. Derived from Jamaican patois 'bomboclat,' a strong profanity. The go-to wombo curse word when something is truly unacceptable.",
+      "definition": "A full, committed thirst trap \u2014 a deliberate and maximally attention-seeking display of attractiveness.",
       "part_of_speech": "Noun",
-      "theme": "humor",
-      "example": ""
+      "theme": "attraction",
+      "example": "She walked in and dropped a totstrap that had the whole room losing focus."
     }
   ]
 }
