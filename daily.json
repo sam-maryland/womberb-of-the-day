@@ -1,31 +1,29 @@
 {
-  "sentence": "Never trust a microjorkpeanemis your sonbrella fell asleep during.",
-  "date": "2026-12-14",
-  "theme": "cinema",
+  "sentence": "Brokly, even a pareson cannot season what you refused to cook.",
+  "date": "2026-12-16",
+  "theme": "food",
   "wombos": [
     {
-      "word": "Microjorkpeanemis",
+      "word": "Brokly",
       "components": [
-        "Microscopic",
-        "Jork",
-        "Peanemis"
+        "Bro",
+        "Frankly"
       ],
-      "definition": "A microscopic-scale John Pork peak cinema analysis \u2014 the tiniest, most granular breakdown of John Pork content imaginable.",
-      "part_of_speech": "Noun",
-      "theme": "cinema",
-      "example": "He zoomed in frame by frame \u2014 that was a true microjorkpeanemis."
+      "definition": "Frankly, in a bro-coded register \u2014 used like 'honestly' to introduce a candid take. Especially useful for chaining food wombos in a single sentence without sounding deranged.",
+      "part_of_speech": "Adverb",
+      "theme": "food",
+      "example": "Brokly, my glazed bronut wants to quiche loreain to your chiquin paurmisan."
     },
     {
-      "word": "Sonbrella",
+      "word": "Pareson",
       "components": [
-        "Son",
-        "Bro",
-        "Fella"
+        "Parent",
+        "Son"
       ],
-      "definition": "A catch-all term for a close companion who embodies son, bro, and fella energy simultaneously \u2014 a versatile term of endearment for a trusted friend.",
+      "definition": "A parent figure who also carries son energy \u2014 someone who is both a guiding presence and a peer.",
       "part_of_speech": "Noun",
       "theme": "relationships",
-      "example": "Me and my sonbrella have been rolling together for years."
+      "example": "He's not just a dad, he's a real pareson \u2014 always in your corner."
     }
   ]
 }
