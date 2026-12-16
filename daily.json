@@ -1,29 +1,30 @@
 {
-  "sentence": "Brokly, even a pareson cannot season what you refused to cook.",
+  "sentence": "Bring your sonbrella. Leave the acaro to find their own door.",
   "date": "2026-12-16",
-  "theme": "food",
+  "theme": "relationships",
   "wombos": [
     {
-      "word": "Brokly",
+      "word": "Sonbrella",
       "components": [
+        "Son",
         "Bro",
-        "Frankly"
+        "Fella"
       ],
-      "definition": "Frankly, in a bro-coded register \u2014 used like 'honestly' to introduce a candid take. Especially useful for chaining food wombos in a single sentence without sounding deranged.",
-      "part_of_speech": "Adverb",
-      "theme": "food",
-      "example": "Brokly, my glazed bronut wants to quiche loreain to your chiquin paurmisan."
-    },
-    {
-      "word": "Pareson",
-      "components": [
-        "Parent",
-        "Son"
-      ],
-      "definition": "A parent figure who also carries son energy \u2014 someone who is both a guiding presence and a peer.",
+      "definition": "A catch-all term for a close companion who embodies son, bro, and fella energy simultaneously \u2014 a versatile term of endearment for a trusted friend.",
       "part_of_speech": "Noun",
       "theme": "relationships",
-      "example": "He's not just a dad, he's a real pareson \u2014 always in your corner."
+      "example": "Me and my sonbrella have been rolling together for years."
+    },
+    {
+      "word": "Acaro",
+      "components": [
+        "Ace",
+        "Aro"
+      ],
+      "definition": "Someone who is both asexual and aromantic \u2014 existing at the intersection of ace and aro identities.",
+      "part_of_speech": "Noun",
+      "theme": "identity",
+      "example": "He finally found the word for it \u2014 acaro, and it clicked immediately."
     }
   ]
 }
