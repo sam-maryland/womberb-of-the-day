@@ -1,30 +1,30 @@
 {
-  "sentence": "Bring your sonbrella. Leave the acaro to find their own door.",
-  "date": "2026-12-16",
-  "theme": "relationships",
+  "sentence": "No gloujee survives a quiche peanemis done in bad lighting.",
+  "date": "2026-12-17",
+  "theme": "excellence",
   "wombos": [
     {
-      "word": "Sonbrella",
+      "word": "Gloujee",
       "components": [
-        "Son",
-        "Bro",
-        "Fella"
+        "Glow Up",
+        "Boujee"
       ],
-      "definition": "A catch-all term for a close companion who embodies son, bro, and fella energy simultaneously \u2014 a versatile term of endearment for a trusted friend.",
+      "definition": "The state of becoming increasingly luxurious and elevated \u2014 a glow-up that takes something already boujee (upscale, lavish) to even greater heights. Getting more fancy over time.",
       "part_of_speech": "Noun",
-      "theme": "relationships",
-      "example": "Me and my sonbrella have been rolling together for years."
+      "theme": "excellence",
+      "example": ""
     },
     {
-      "word": "Acaro",
+      "word": "Quiche Peanemis",
       "components": [
-        "Ace",
-        "Aro"
+        "Quirky",
+        "Niche",
+        "Peanemis"
       ],
-      "definition": "Someone who is both asexual and aromantic \u2014 existing at the intersection of ace and aro identities.",
+      "definition": "A peak cinema analysis that focuses on content which is quirky and niche \u2014 an offbeat, hyper-specific deep dive into obscure or unconventional subject matter.",
       "part_of_speech": "Noun",
-      "theme": "identity",
-      "example": "He finally found the word for it \u2014 acaro, and it clicked immediately."
+      "theme": "analysis",
+      "example": "That documentary breakdown was a full quiche peanemis \u2014 nobody else would have even noticed those details."
     }
   ]
 }
