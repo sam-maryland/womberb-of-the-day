@@ -1,30 +1,29 @@
 {
-  "sentence": "No gloujee survives a quiche peanemis done in bad lighting.",
-  "date": "2026-12-17",
-  "theme": "excellence",
+  "sentence": "Spend your rizzirk first. Save the peap for when the room goes quiet.",
+  "date": "2026-12-18",
+  "theme": "motivation",
   "wombos": [
     {
-      "word": "Gloujee",
+      "word": "Peap",
       "components": [
-        "Glow Up",
-        "Boujee"
+        "Peak",
+        "Pep"
       ],
-      "definition": "The state of becoming increasingly luxurious and elevated \u2014 a glow-up that takes something already boujee (upscale, lavish) to even greater heights. Getting more fancy over time.",
+      "definition": "A peak pep talk \u2014 an exceptionally powerful or uplifting form of encouragement that brings someone to their best self.",
       "part_of_speech": "Noun",
-      "theme": "excellence",
-      "example": ""
+      "theme": "motivation",
+      "example": "He wasn't feeling it, so I gave him a peap talk before the big moment."
     },
     {
-      "word": "Quiche Peanemis",
+      "word": "Rizzirk",
       "components": [
-        "Quirky",
-        "Niche",
-        "Peanemis"
+        "Rizz",
+        "Kirk"
       ],
-      "definition": "A peak cinema analysis that focuses on content which is quirky and niche \u2014 an offbeat, hyper-specific deep dive into obscure or unconventional subject matter.",
+      "definition": "A Kirk-flavored form of rizz \u2014 charm and magnetic appeal delivered with a cool, understated confidence.",
       "part_of_speech": "Noun",
-      "theme": "analysis",
-      "example": "That documentary breakdown was a full quiche peanemis \u2014 nobody else would have even noticed those details."
+      "theme": "attraction",
+      "example": "He walked in the room and the Rizzirk was immediate."
     }
   ]
 }
