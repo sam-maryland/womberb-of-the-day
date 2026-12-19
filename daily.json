@@ -1,29 +1,29 @@
 {
-  "sentence": "Spend your rizzirk first. Save the peap for when the room goes quiet.",
-  "date": "2026-12-18",
-  "theme": "motivation",
+  "sentence": "Earn the hurn before you call anything exquichite.",
+  "date": "2026-12-19",
+  "theme": "food",
   "wombos": [
     {
-      "word": "Peap",
+      "word": "Exquichite",
       "components": [
-        "Peak",
-        "Pep"
+        "Exquisite",
+        "Quiche"
       ],
-      "definition": "A peak pep talk \u2014 an exceptionally powerful or uplifting form of encouragement that brings someone to their best self.",
-      "part_of_speech": "Noun",
-      "theme": "motivation",
-      "example": "He wasn't feeling it, so I gave him a peap talk before the big moment."
+      "definition": "Something so delicious or impressively good that it transcends ordinary quality \u2014 exquisite to the point of quiche-level richness and satisfaction.",
+      "part_of_speech": "Adjective",
+      "theme": "food",
+      "example": "The ramen at that spot was absolutely exquichite \u2014 I couldn't stop eating."
     },
     {
-      "word": "Rizzirk",
+      "word": "Hurn",
       "components": [
-        "Rizz",
-        "Kirk"
+        "Hand",
+        "Burn"
       ],
-      "definition": "A Kirk-flavored form of rizz \u2014 charm and magnetic appeal delivered with a cool, understated confidence.",
+      "definition": "A hand burn \u2014 specifically the kind sustained during peak fireworks or barbecue activity. A badge of festive recklessness.",
       "part_of_speech": "Noun",
-      "theme": "attraction",
-      "example": "He walked in the room and the Rizzirk was immediate."
+      "theme": "celebration",
+      "example": "Came home with a hurn but zero regrets."
     }
   ]
 }
