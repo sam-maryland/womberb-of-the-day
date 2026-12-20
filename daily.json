@@ -1,29 +1,29 @@
 {
-  "sentence": "Earn the hurn before you call anything exquichite.",
-  "date": "2026-12-19",
-  "theme": "food",
+  "sentence": "Lowkenuine fuel burns longest. Sky's the Kirmit \u2014 don't idle at the gate.",
+  "date": "2026-12-20",
+  "theme": "motivation",
   "wombos": [
     {
-      "word": "Exquichite",
+      "word": "Sky's The Kirmit",
       "components": [
-        "Exquisite",
-        "Quiche"
+        "Kirk",
+        "Sky's The Limit"
       ],
-      "definition": "Something so delicious or impressively good that it transcends ordinary quality \u2014 exquisite to the point of quiche-level richness and satisfaction.",
-      "part_of_speech": "Adjective",
-      "theme": "food",
-      "example": "The ramen at that spot was absolutely exquichite \u2014 I couldn't stop eating."
+      "definition": "A Kirk-coded take on \"the sky's the limit\" \u2014 the idea that potential is boundless when you're operating with Kirk energy.",
+      "part_of_speech": "Phrase",
+      "theme": "motivation",
+      "example": "Keep going \u2014 sky's the Kirmit for someone with your Kirkelligence."
     },
     {
-      "word": "Hurn",
+      "word": "Lowkenuine",
       "components": [
-        "Hand",
-        "Burn"
+        "Lowkey",
+        "Genuine"
       ],
-      "definition": "A hand burn \u2014 specifically the kind sustained during peak fireworks or barbecue activity. A badge of festive recklessness.",
-      "part_of_speech": "Noun",
-      "theme": "celebration",
-      "example": "Came home with a hurn but zero regrets."
+      "definition": "Authentically and sincerely genuine without making a big show of it \u2014 real, but understated. 'Lowkey' means subtly or quietly. Someone being lowkenuine is truly sincere, just not loud about it.",
+      "part_of_speech": "Adjective",
+      "theme": "wisdom",
+      "example": ""
     }
   ]
 }
