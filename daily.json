@@ -1,28 +1,29 @@
 {
-  "sentence": "Lowkenuine fuel burns longest. Sky's the Kirmit \u2014 don't idle at the gate.",
-  "date": "2026-12-20",
-  "theme": "motivation",
+  "sentence": "Wombaclot wallaki fills a quiche room faster than it empties one.",
+  "date": "2026-12-21",
+  "theme": "insult",
   "wombos": [
     {
-      "word": "Sky's The Kirmit",
+      "word": "Wombaclot Wallaki",
       "components": [
-        "Kirk",
-        "Sky's The Limit"
+        "Wombo",
+        "Bloodclot",
+        "Wack"
       ],
-      "definition": "A Kirk-coded take on \"the sky's the limit\" \u2014 the idea that potential is boundless when you're operating with Kirk energy.",
+      "definition": "An exclamation used when two people in the same room both have terrible wombos \u2014 doubly bad, doubly unimpressive. A compound insult that layers Jamaican patois energy onto the already-damning verdict of 'wack.'",
       "part_of_speech": "Phrase",
-      "theme": "motivation",
-      "example": "Keep going \u2014 sky's the Kirmit for someone with your Kirkelligence."
+      "theme": "insult",
+      "example": "One spoke English, the other spoke patois, and both were lost \u2014 wombaclot wallaki."
     },
     {
-      "word": "Lowkenuine",
+      "word": "Quiche",
       "components": [
-        "Lowkey",
-        "Genuine"
+        "Quirky",
+        "Niche"
       ],
-      "definition": "Authentically and sincerely genuine without making a big show of it \u2014 real, but understated. 'Lowkey' means subtly or quietly. Someone being lowkenuine is truly sincere, just not loud about it.",
+      "definition": "Eccentric, obscure, and proudly specific to one person's taste. Used like 'quirky' or 'niche' to describe a hobby, interest, or vibe that is uniquely odd and unapologetically so.",
       "part_of_speech": "Adjective",
-      "theme": "wisdom",
+      "theme": "quiche",
       "example": ""
     }
   ]
