@@ -1,29 +1,30 @@
 {
-  "sentence": "Every barbeken ends. Issue your Nintento before they light the coals.",
-  "date": "2026-12-22",
-  "theme": "refusal",
+  "sentence": "You cannot share a lapeace with a huzz you've been lying to.",
+  "date": "2026-12-23",
+  "theme": "spirituality",
   "wombos": [
     {
-      "word": "Nintento",
+      "word": "Lapeace",
       "components": [
-        "Nintendo",
-        "No"
+        "Large",
+        "Open",
+        "Space"
       ],
-      "definition": "An emphatic refusal or expression of extreme unwillingness. Scalable in intensity: 'Nintento' for a strong no, 'Super Nintento' for a stronger no, and 'Nintento 64' for the most absolute refusal.",
-      "part_of_speech": "Phrase",
-      "theme": "refusal",
-      "example": "You want me to wake up at 5 AM? Nintento 64."
+      "definition": "A large, open space that radiates peace \u2014 a physical environment so expansive and uncluttered that it induces calm and spiritual clarity.",
+      "part_of_speech": "Noun",
+      "theme": "spirituality",
+      "example": "He found a lapeace out in the hills and has been meditating there ever since."
     },
     {
-      "word": "Barbeken",
+      "word": "Huzz",
       "components": [
-        "Barbecue",
-        "Ken"
+        "Homie",
+        "Cuz"
       ],
-      "definition": "A barbecue Kirk \u2014 a peak, celebratory cookout figure. The barbecue-coded version of a Ken, embodying festive outdoor energy.",
+      "definition": "A close friend or companion \u2014 a term of endearment blending the warmth of 'homie' with the familiarity of 'cuz.'",
       "part_of_speech": "Noun",
-      "theme": "food",
-      "example": "He showed up with a full spread \u2014 total barbeken energy."
+      "theme": "relationships",
+      "example": "What's good, huzz \u2014 haven't seen you in a minute."
     }
   ]
 }
