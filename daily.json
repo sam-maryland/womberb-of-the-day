@@ -1,30 +1,28 @@
 {
-  "sentence": "You cannot share a lapeace with a huzz you've been lying to.",
-  "date": "2026-12-23",
-  "theme": "spirituality",
+  "sentence": "Every Spainker at the farket knows which tongue to haggle in.",
+  "date": "2026-12-24",
+  "theme": "language",
   "wombos": [
     {
-      "word": "Lapeace",
+      "word": "Spainker",
       "components": [
-        "Large",
-        "Open",
-        "Space"
+        "Spanish",
+        "English speaker"
       ],
-      "definition": "A large, open space that radiates peace \u2014 a physical environment so expansive and uncluttered that it induces calm and spiritual clarity.",
+      "definition": "A person who speaks both Spanish and English; a bilingual Spanish-English speaker.",
       "part_of_speech": "Noun",
-      "theme": "spirituality",
-      "example": "He found a lapeace out in the hills and has been meditating there ever since."
+      "theme": "language",
+      "example": "As a Spainker, she could switch between languages mid-conversation effortlessly."
     },
     {
-      "word": "Huzz",
+      "word": "Farket",
       "components": [
-        "Homie",
-        "Cuz"
+        "Farmer's Market"
       ],
-      "definition": "A close friend or companion \u2014 a term of endearment blending the warmth of 'homie' with the familiarity of 'cuz.'",
+      "definition": "A farmer's market. A casual, clipped blend used in place of the full phrase when referring to the quirky, niche outdoor market experience.",
       "part_of_speech": "Noun",
-      "theme": "relationships",
-      "example": "What's good, huzz \u2014 haven't seen you in a minute."
+      "theme": "food",
+      "example": "We hit up the farket Saturday morning and came back with sourdough and weird honey."
     }
   ]
 }
