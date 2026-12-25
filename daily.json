@@ -1,28 +1,29 @@
 {
-  "sentence": "Every Spainker at the farket knows which tongue to haggle in.",
-  "date": "2026-12-24",
-  "theme": "language",
+  "sentence": "Senura cannot be built from legolous instructions.",
+  "date": "2026-12-25",
+  "theme": "personality",
   "wombos": [
     {
-      "word": "Spainker",
+      "word": "Senura",
       "components": [
-        "Spanish",
-        "English speaker"
+        "Sendy",
+        "Aura"
       ],
-      "definition": "A person who speaks both Spanish and English; a bilingual Spanish-English speaker.",
+      "definition": "The specific aura of Sendy \u2014 a self-referential term for Professor Sendy's own personal energy and presence.",
       "part_of_speech": "Noun",
-      "theme": "language",
-      "example": "As a Spainker, she could switch between languages mid-conversation effortlessly."
+      "theme": "personality",
+      "example": "You can't teach the senura \u2014 you either have it or you don't."
     },
     {
-      "word": "Farket",
+      "word": "Legolous",
       "components": [
-        "Farmer's Market"
+        "Legos",
+        "Ridiculous"
       ],
-      "definition": "A farmer's market. A casual, clipped blend used in place of the full phrase when referring to the quirky, niche outdoor market experience.",
-      "part_of_speech": "Noun",
-      "theme": "food",
-      "example": "We hit up the farket Saturday morning and came back with sourdough and weird honey."
+      "definition": "Ridiculous in the way that Legos are \u2014 absurdly elaborate, unnecessarily complex, or just plain wild.",
+      "part_of_speech": "Adjective",
+      "theme": "lifestyle",
+      "example": "E.J., you and your Legos are completely Legolous."
     }
   ]
 }
