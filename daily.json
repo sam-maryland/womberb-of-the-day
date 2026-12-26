@@ -1,29 +1,29 @@
 {
-  "sentence": "Senura cannot be built from legolous instructions.",
-  "date": "2026-12-25",
-  "theme": "personality",
+  "sentence": "Never have your chalashout on someone else's quton.",
+  "date": "2026-12-26",
+  "theme": "furniture",
   "wombos": [
     {
-      "word": "Senura",
+      "word": "Quton",
       "components": [
-        "Sendy",
-        "Aura"
+        "Quiche",
+        "Futon"
       ],
-      "definition": "The specific aura of Sendy \u2014 a self-referential term for Professor Sendy's own personal energy and presence.",
+      "definition": "A futon that carries quirky, niche energy \u2014 a couch or lounging surface with an unexpectedly eccentric or offbeat character.",
       "part_of_speech": "Noun",
-      "theme": "personality",
-      "example": "You can't teach the senura \u2014 you either have it or you don't."
+      "theme": "furniture",
+      "example": "I've done some of my best thinking stretched out on that quton."
     },
     {
-      "word": "Legolous",
+      "word": "Chalashout",
       "components": [
-        "Legos",
-        "Ridiculous"
+        "Chalant",
+        "Crashout"
       ],
-      "definition": "Ridiculous in the way that Legos are \u2014 absurdly elaborate, unnecessarily complex, or just plain wild.",
-      "part_of_speech": "Adjective",
-      "theme": "lifestyle",
-      "example": "E.J., you and your Legos are completely Legolous."
+      "definition": "A very chalant \u2014 i.e., fully visible and dramatic \u2014 emotional crashout. An outburst that is anything but nonchalant.",
+      "part_of_speech": "Noun",
+      "theme": "emotion",
+      "example": "She walked in, saw the mess, and immediately had a chalashout in the living room."
     }
   ]
 }
