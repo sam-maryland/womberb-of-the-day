@@ -1,29 +1,30 @@
 {
-  "sentence": "Never have your chalashout on someone else's quton.",
-  "date": "2026-12-26",
-  "theme": "furniture",
+  "sentence": "Hallloween fades. Leave before your aurwell fills the doorway.",
+  "date": "2026-12-27",
+  "theme": "greetings",
   "wombos": [
     {
-      "word": "Quton",
+      "word": "Hallloween",
       "components": [
-        "Quiche",
-        "Futon"
+        "Hallo",
+        "Halloween"
       ],
-      "definition": "A futon that carries quirky, niche energy \u2014 a couch or lounging surface with an unexpectedly eccentric or offbeat character.",
-      "part_of_speech": "Noun",
-      "theme": "furniture",
-      "example": "I've done some of my best thinking stretched out on that quton."
+      "definition": "A Halloween greeting blending the German or Dutch 'Hallo' with 'Halloween.' A European-flavored seasonal salutation for the spooky holiday.",
+      "part_of_speech": "Phrase",
+      "theme": "greetings",
+      "example": "He answered the door in a vampire cape and greeted the children with 'Hallloween!'"
     },
     {
-      "word": "Chalashout",
+      "word": "Aurwell",
       "components": [
-        "Chalant",
-        "Crashout"
+        "Aura",
+        "Farewell",
+        "John Pork"
       ],
-      "definition": "A very chalant \u2014 i.e., fully visible and dramatic \u2014 emotional crashout. An outburst that is anything but nonchalant.",
+      "definition": "A farewell aura \u2014 the specific bittersweet energy of a goodbye, carried by the legendary departed presence of John Pork.",
       "part_of_speech": "Noun",
-      "theme": "emotion",
-      "example": "She walked in, saw the mess, and immediately had a chalashout in the living room."
+      "theme": "personality",
+      "example": "The end of the era hit different \u2014 nothing but aurwell from here."
     }
   ]
 }
