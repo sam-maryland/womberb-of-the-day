@@ -1,30 +1,29 @@
 {
-  "sentence": "Hallloween fades. Leave before your aurwell fills the doorway.",
-  "date": "2026-12-27",
-  "theme": "greetings",
+  "sentence": "Horas behindthesceanemis will find the cracks you painted over.",
+  "date": "2026-12-28",
+  "theme": "analysis",
   "wombos": [
     {
-      "word": "Hallloween",
+      "word": "Behindthesceanemis",
       "components": [
-        "Hallo",
-        "Halloween"
+        "Behind The Scenes",
+        "Peanemis"
       ],
-      "definition": "A Halloween greeting blending the German or Dutch 'Hallo' with 'Halloween.' A European-flavored seasonal salutation for the spooky holiday.",
-      "part_of_speech": "Phrase",
-      "theme": "greetings",
-      "example": "He answered the door in a vampire cape and greeted the children with 'Hallloween!'"
+      "definition": "A peak cinema analysis focused on behind-the-scenes information \u2014 a deep dive into the production, making-of, or unseen processes behind a subject.",
+      "part_of_speech": "Noun",
+      "theme": "analysis",
+      "example": "The behindthesceanemis he dropped on that film's production was more interesting than the movie itself."
     },
     {
-      "word": "Aurwell",
+      "word": "Horas",
       "components": [
-        "Aura",
-        "Farewell",
-        "John Pork"
+        "Horribly",
+        "Gas"
       ],
-      "definition": "A farewell aura \u2014 the specific bittersweet energy of a goodbye, carried by the legendary departed presence of John Pork.",
-      "part_of_speech": "Noun",
-      "theme": "personality",
-      "example": "The end of the era hit different \u2014 nothing but aurwell from here."
+      "definition": "So incredibly impressive that it borders on an unreasonable, almost horrifying level of greatness \u2014 the extreme ceiling of being gas.",
+      "part_of_speech": "Adjective",
+      "theme": "compliment",
+      "example": "She's not just moras \u2014 she's straight-up horas at this game."
     }
   ]
 }
