@@ -1,29 +1,30 @@
 {
-  "sentence": "Horas behindthesceanemis will find the cracks you painted over.",
-  "date": "2026-12-28",
-  "theme": "analysis",
+  "sentence": "Paurming cures the bronely no gym session ever reached.",
+  "date": "2026-12-29",
+  "theme": "selfimprovement",
   "wombos": [
     {
-      "word": "Behindthesceanemis",
+      "word": "Paurming",
       "components": [
-        "Behind The Scenes",
-        "Peanemis"
+        "Prime",
+        "Aura",
+        "Farming"
       ],
-      "definition": "A peak cinema analysis focused on behind-the-scenes information \u2014 a deep dive into the production, making-of, or unseen processes behind a subject.",
-      "part_of_speech": "Noun",
-      "theme": "analysis",
-      "example": "The behindthesceanemis he dropped on that film's production was more interesting than the movie itself."
+      "definition": "The act of actively cultivating a peak aura \u2014 putting in the work to build and project your most elite energy.",
+      "part_of_speech": "Verb",
+      "theme": "selfimprovement",
+      "example": "He's been paurming all semester and now everyone notices when he walks in."
     },
     {
-      "word": "Horas",
+      "word": "Bronely",
       "components": [
-        "Horribly",
-        "Gas"
+        "Bro",
+        "Lonely"
       ],
-      "definition": "So incredibly impressive that it borders on an unreasonable, almost horrifying level of greatness \u2014 the extreme ceiling of being gas.",
+      "definition": "The specific loneliness felt by a bro \u2014 a state of solitude that is distinctly masculine and low-key unspoken, the kind a guy won't easily admit to.",
       "part_of_speech": "Adjective",
-      "theme": "compliment",
-      "example": "She's not just moras \u2014 she's straight-up horas at this game."
+      "theme": "emotions",
+      "example": "He laughed it off at the party, but deep down he was totally Bronely."
     }
   ]
 }
