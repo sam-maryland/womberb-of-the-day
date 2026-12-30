@@ -1,30 +1,29 @@
 {
-  "sentence": "Paurming cures the bronely no gym session ever reached.",
-  "date": "2026-12-29",
-  "theme": "selfimprovement",
+  "sentence": "Deadassionately Lorraine the room, or leave the lore on the table.",
+  "date": "2026-12-30",
+  "theme": "knowledge",
   "wombos": [
     {
-      "word": "Paurming",
+      "word": "Lorraine",
       "components": [
-        "Prime",
-        "Aura",
-        "Farming"
+        "Lore",
+        "Explain"
       ],
-      "definition": "The act of actively cultivating a peak aura \u2014 putting in the work to build and project your most elite energy.",
+      "definition": "To explain the lore \u2014 to break down the backstory, context, or deep background of a situation or subject.",
       "part_of_speech": "Verb",
-      "theme": "selfimprovement",
-      "example": "He's been paurming all semester and now everyone notices when he walks in."
+      "theme": "knowledge",
+      "example": "Let me Lorraine the whole situation before you form an opinion."
     },
     {
-      "word": "Bronely",
+      "word": "Deadassionately",
       "components": [
-        "Bro",
-        "Lonely"
+        "Deadass",
+        "Passionately"
       ],
-      "definition": "The specific loneliness felt by a bro \u2014 a state of solitude that is distinctly masculine and low-key unspoken, the kind a guy won't easily admit to.",
-      "part_of_speech": "Adjective",
-      "theme": "emotions",
-      "example": "He laughed it off at the party, but deep down he was totally Bronely."
+      "definition": "With complete sincerity and full passion \u2014 no irony, no hedging, just genuine intensity. 'Deadass' means completely serious; combined with 'passionately' it means doing something with your whole chest. 'I deadassionately believe this.'",
+      "part_of_speech": "Adverb",
+      "theme": "wisdom",
+      "example": ""
     }
   ]
 }
