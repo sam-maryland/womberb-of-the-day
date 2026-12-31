@@ -1,28 +1,30 @@
 {
-  "sentence": "Deadassionately Lorraine the room, or leave the lore on the table.",
-  "date": "2026-12-30",
-  "theme": "knowledge",
+  "sentence": "Stay crocked in. Your chilleanemis will find you when the lid comes off.",
+  "date": "2026-12-31",
+  "theme": "hustle",
   "wombos": [
     {
-      "word": "Lorraine",
+      "word": "Crocked In",
       "components": [
-        "Lore",
-        "Explain"
+        "Cooking",
+        "Locked In"
       ],
-      "definition": "To explain the lore \u2014 to break down the backstory, context, or deep background of a situation or subject.",
-      "part_of_speech": "Verb",
-      "theme": "knowledge",
-      "example": "Let me Lorraine the whole situation before you form an opinion."
+      "definition": "The state of being locked in while actively cooking \u2014 in a deep zone of productive output, like something is simmering to perfection.",
+      "part_of_speech": "Phrase",
+      "theme": "hustle",
+      "example": "Don't interrupt me right now \u2014 I'm completely crocked in on this project."
     },
     {
-      "word": "Deadassionately",
+      "word": "Chilleanemis",
       "components": [
-        "Deadass",
-        "Passionately"
+        "Chill",
+        "Peak",
+        "Cinema",
+        "Analysis"
       ],
-      "definition": "With complete sincerity and full passion \u2014 no irony, no hedging, just genuine intensity. 'Deadass' means completely serious; combined with 'passionately' it means doing something with your whole chest. 'I deadassionately believe this.'",
-      "part_of_speech": "Adverb",
-      "theme": "wisdom",
+      "definition": "A relaxed, unbothered peanemis delivered with total calm \u2014 the nonchalashout-adjacent version of a full analysis. Less intense than a spicypeanemis, more lowted than a regular peanemis.",
+      "part_of_speech": "Noun",
+      "theme": "cinema",
       "example": ""
     }
   ]
