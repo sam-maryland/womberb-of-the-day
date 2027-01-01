@@ -1,31 +1,29 @@
 {
-  "sentence": "Stay crocked in. Your chilleanemis will find you when the lid comes off.",
-  "date": "2026-12-31",
-  "theme": "hustle",
+  "sentence": "Banalvisions mid-rendezboo will ruin the whole evening.",
+  "date": "2027-01-01",
+  "theme": "romance",
   "wombos": [
     {
-      "word": "Crocked In",
+      "word": "Rendezboo",
       "components": [
-        "Cooking",
-        "Locked In"
+        "Rendezvous",
+        "Boo"
       ],
-      "definition": "The state of being locked in while actively cooking \u2014 in a deep zone of productive output, like something is simmering to perfection.",
-      "part_of_speech": "Phrase",
-      "theme": "hustle",
-      "example": "Don't interrupt me right now \u2014 I'm completely crocked in on this project."
+      "definition": "A romantic rendezvous with your boo. Used in place of 'rendezvous' when it's with someone you're into: 'your rendezboo, your serendookie.'",
+      "part_of_speech": "Noun",
+      "theme": "romance",
+      "example": ""
     },
     {
-      "word": "Chilleanemis",
+      "word": "Banalvisions",
       "components": [
-        "Chill",
-        "Peak",
-        "Cinema",
-        "Analysis"
+        "Ball Analysis",
+        "Revisions"
       ],
-      "definition": "A relaxed, unbothered peanemis delivered with total calm \u2014 the nonchalashout-adjacent version of a full analysis. Less intense than a spicypeanemis, more lowted than a regular peanemis.",
+      "definition": "Revised analyses of ball \u2014 the ongoing process of refining and updating one's understanding of ball through critical re-examination.",
       "part_of_speech": "Noun",
-      "theme": "cinema",
-      "example": ""
+      "theme": "ball",
+      "example": "After watching the replay, he had some serious banalvisions about the final play."
     }
   ]
 }
