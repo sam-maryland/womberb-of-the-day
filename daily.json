@@ -1,29 +1,30 @@
 {
-  "sentence": "Banalvisions mid-rendezboo will ruin the whole evening.",
-  "date": "2027-01-01",
-  "theme": "romance",
+  "sentence": "Burgerkingpeanemis writes the scene. Funkeanehhmis just nods at it.",
+  "date": "2027-01-02",
+  "theme": "cinema",
   "wombos": [
     {
-      "word": "Rendezboo",
+      "word": "Funkeanehhmis",
       "components": [
-        "Rendezvous",
-        "Boo"
+        "Funky",
+        "Ehh",
+        "Peanemis"
       ],
-      "definition": "A romantic rendezvous with your boo. Used in place of 'rendezvous' when it's with someone you're into: 'your rendezboo, your serendookie.'",
+      "definition": "A peak cinema analysis that carries a funky, lukewarm energy \u2014 a critical breakdown delivered with groovy indifference.",
       "part_of_speech": "Noun",
-      "theme": "romance",
-      "example": ""
+      "theme": "cinema",
+      "example": "The review was decent but it came out as more of a funkeanehhmis than a true peanemis."
     },
     {
-      "word": "Banalvisions",
+      "word": "Burgerkingpeanemis",
       "components": [
-        "Ball Analysis",
-        "Revisions"
+        "Burger King",
+        "Peanemis"
       ],
-      "definition": "Revised analyses of ball \u2014 the ongoing process of refining and updating one's understanding of ball through critical re-examination.",
+      "definition": "A peak-cinema-level peanemis fueled by burning anger \u2014 the intense, almost royal creative or analytical flow state that ignites specifically from frustration and working through it.",
       "part_of_speech": "Noun",
-      "theme": "ball",
-      "example": "After watching the replay, he had some serious banalvisions about the final play."
+      "theme": "creativity",
+      "example": "The rage didn't slow him down \u2014 it gave him a full burgerkingpeanemis and he finished the analysis in one sitting."
     }
   ]
 }
